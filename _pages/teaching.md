@@ -60,6 +60,6 @@ I have received teaching evaluations above the departmental average across all s
 
 > "Professor Kharabsheh is easy to talk to and makes asking questions and participating in class effortless. He never made a student feel less-than for not understanding. He was always available to meet with students during office hours and quickly after class for shorter questions."
 
-"I think he is a fantastic professor. I really like that he takes students opinions into account especially from these reviews which he always mentions in class. This shows how much he cares about the success of his students."
+> "I think he is a fantastic professor. I really like that he takes students opinions into account especially from these reviews which he always mentions in class. This shows how much he cares about the success of his students."
 
-"He is a great teacher, he cares about using learning not memorizing the material. I enjoyed how caring he was given my circumstances."
+> "He is a great teacher, he cares about using learning not memorizing the material. I enjoyed how caring he was given my circumstances."

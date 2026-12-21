@@ -9,7 +9,7 @@ redirect_from:
 
 Welcome! I am a PhD Candidate in the Department of Economics at the University at Albany, SUNY, on the 2026–2027 academic job market.
 
-My research is in health economics, with a focus on physician location, healthcare access, and the effects of healthcare workforce disruptions on population health. My job market paper, *"When Training Stops: The Effects of Residency Program Closures on Mortality Rate"* (with Hyoshin Ki), examines how the closure of medical residency programs affects local population mortality.
+My research is in health economics, with a focus on physician location, healthcare access, and the effects of healthcare workforce disruptions on population health. My job market paper, *"When Training Stops: The Effects of Residency Program Closures on Mortality"* (with Hyoshin Ki), examines how the closure of medical residency programs affects local population mortality.
 
 I will present this work at the 2027 ASSA Annual Meeting in Washington, D.C.
 

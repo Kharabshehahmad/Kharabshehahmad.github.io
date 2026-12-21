@@ -48,9 +48,7 @@ I have received teaching evaluations above the departmental average across all s
 | Fall 2026   | AECO 110     | 3.86       | 3.51      | 3.86   | 3.37      |
 
 
-### Selected Student Comments
 
-### Selected Student Comments
 
 ### Selected Student Comments
 

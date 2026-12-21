@@ -63,3 +63,7 @@ I have received teaching evaluations above the departmental average across all s
 > "I think he is a fantastic professor. I really like that he takes students opinions into account especially from these reviews which he always mentions in class. This shows how much he cares about the success of his students."
 
 > "He is a great teacher, he cares about using learning not memorizing the material. I enjoyed how caring he was given my circumstances."
+
+> "I have a great understanding of the topics, and it's one of my favorite classes to attend because the content is genuinely very interesting. I felt as if my understanding of economics had improved. I took this at the same time as Micro Economics and though they were great as a pair"
+
+> "His slides are very thorough and you can tell he spends time preparing for the class."

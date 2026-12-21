@@ -7,7 +7,7 @@ author_profile: true
 
 ## Working Papers
 
-**When Training Stops: The Effects of Residency Program Closures on Mortality Rate**
+**When Training Stops: The Effects of Residency Program Closures on Mortality**
 *with [Hyoshin Ki](https://hyoshinki.github.io/)* ([Download PDF](/files/kharabsheh_jmp.pdf))
 
 
@@ -30,4 +30,4 @@ author_profile: true
 **ASSA Annual Meeting** - Washington, D.C. 
 January 5, 2027.
 <br>
-Presenting: "When Training Stops: The Effects of Residency Program Closures on Mortality Rate" with *[Hyoshin Ki](https://hyoshinki.github.io/)*
+Presenting: "When Training Stops: The Effects of Residency Program Closures on Mortality" with *[Hyoshin Ki](https://hyoshinki.github.io/)*

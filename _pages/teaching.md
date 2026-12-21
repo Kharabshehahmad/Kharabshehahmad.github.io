@@ -36,15 +36,16 @@ author_profile: true
 
 I have received teaching evaluations above the departmental average across all semesters as instructor of record at the University at Albany, SUNY. Full evaluation reports are available upon request.
 
-
 ### Summary (5-point scale)
 
-| Semester    | Overall Instructor | Dept. Avg | Overall Course | Dept. Avg |
-|-------------|--------------------|-----------|----------------|-----------|
-| Fall 2024   | 4.27               | 3.77      | 4.07           | 3.66      |
-| Spring 2025 | 4.42               | 4.17      | 4.47           | 4.06      |
-| Fall 2025   | 4.25               | 4.05      | 4.25           | 3.96      |
-| Spring 2026 | 4.55               | 3.99      | 4.21           | 3.94      |
+| Semester    | Course       | Instructor | Dept. Avg | Course | Dept. Avg |
+|-------------|--------------|:----------:|:---------:|:------:|:---------:|
+| Fall 2024   | AECO 355     | 4.27       | 3.77      | 4.07   | 3.66      |
+| Spring 2025 | AECO 355     | 4.42       | 4.17      | 4.47   | 4.06      |
+| Fall 2025   | AECO 355     | 4.25       | 4.05      | 4.25   | 3.96      |
+| Spring 2026 | AECO 355     | 4.55       | 3.99      | 4.21   | 3.94      |
+| Fall 2026   | AECO 355     | 4.13       | 4.04      | 4.25   | 3.98      |
+| Fall 2026   | AECO 110     | 3.86       | 3.51      | 3.86   | 3.37      |
 
 
 ### Selected Student Comments
@@ -56,3 +57,9 @@ I have received teaching evaluations above the departmental average across all s
 > "Always available to ask questions. Responds to emails in a timely manner. Thoroughly explains topics."
 
 > "Without a doubt the best course I've taken so far in undergrad. Communicated effectively, challenging but gives all the tools necessary to be successful. Outstanding."
+
+> "Professor Kharabsheh is easy to talk to and makes asking questions and participating in class effortless. He never made a student feel less-than for not understanding. He was always available to meet with students during office hours and quickly after class for shorter questions."
+
+"I think he is a fantastic professor. I really like that he takes students opinions into account especially from these reviews which he always mentions in class. This shows how much he cares about the success of his students."
+
+"He is a great teacher, he cares about using learning not memorizing the material. I enjoyed how caring he was given my circumstances."
